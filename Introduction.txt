@@ -1,0 +1,3 @@
+# Elshadie Solomon Introduction
+
+Hi! My name is Elshadie Solomon. I am a senior at NYU majoring in Psychology and Data Science. I have worked with Python, CSV files, and pandas for data analysis. One project I am particularly proud of is presenting my project at M.L.K Scholars Program it consisted of AI and Mental Health Dispareties in marginalized communities.
